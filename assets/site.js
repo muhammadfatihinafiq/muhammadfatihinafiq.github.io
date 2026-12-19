@@ -7,7 +7,7 @@
   const NAV_ITEMS = [
     { key: "home",     label: "About",           anchor: "top", always: true },
     { key: "research", label: "Research",        anchor: "research" },
-    { key: "notes",    label: "Writing & Video", anchor: "writing" },
+    { key: "notes",    label: "Writing & Videos", anchor: "writing" },
     { key: "teaching", label: "Teaching",        anchor: "teaching" },
     { key: "credits", label: "Credits",        anchor: "credits" },
     { key: "papers",   label: "Papers",          href: "papers.html" },

@@ -7,11 +7,13 @@
   const NAV_ITEMS = [
     { key: "home",     label: "About",           anchor: "top", always: true },
     { key: "research", label: "Research",        anchor: "research" },
-    { key: "notes",    label: "Writing, Talks & Video", anchor: "writing" },
+    { key: "notes",    label: "Writing & Video", anchor: "writing" },
     { key: "teaching", label: "Teaching",        anchor: "teaching" },
+    { key: "credits", label: "Credits",        anchor: "credits" },
     { key: "papers",   label: "Papers",          href: "papers.html" },
     { key: "cv",       label: "CV",              href: "cv.html" },
     { key: "misc",     label: "Misc",            href: "misc.html" },
+    { key: "reading",     label: "Reading",            href: "reading.html" },
   ];
 
   const page = document.body.dataset.page || "home";
@@ -46,7 +48,7 @@
   fav.href = "data:image/svg+xml," + encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">' +
     '<rect width="64" height="64" rx="14" fill="#7d2e2b"/>' +
-    '<text x="32" y="45" font-family="Georgia,serif" font-size="38" fill="#faf7f2" text-anchor="middle">D</text></svg>');
+    '<text x="32" y="45" font-family="Georgia,serif" font-size="38" fill="#faf7f2" text-anchor="middle">M</text></svg>');
   document.head.append(fav);
 
   // ----- light/dark toggle -----
@@ -107,12 +109,18 @@
     const items = [];
     if (SITE.email)
       items.push(`<li><span class="label">Email</span><a href="mailto:${SITE.email}">${SITE.email}</a></li>`);
-    if (SITE.kcl)
-      items.push(`<li><span class="label">King&rsquo;s</span><a href="${SITE.kcl}">profile</a></li>`);
     if (SITE.arxiv)
       items.push(`<li><span class="label">arXiv</span><a href="${SITE.arxiv}">profile</a></li>`);
     if (SITE.linkedin)
       items.push(`<li><span class="label">LinkedIn</span><a href="${SITE.linkedin}">profile</a></li>`);
+    if (SITE.Orcid)
+      items.push(`<li><span class="label">ORCID</span><a href="${SITE.Orcid}">profile</a></li>`);
+    if (SITE.ResearchGate)
+      items.push(`<li><span class="label">ResearchGate</span><a href="${SITE.ResearchGate}">profile</a></li>`);
+    if (SITE.Scopus)
+      items.push(`<li><span class="label">Scopus</span><a href="${SITE.Scopus}">profile</a></li>`);
+    if (SITE.GoogleScholar)
+      items.push(`<li><span class="label">Google Scholar</span><a href="${SITE.GoogleScholar}">profile</a></li>`);
     contact.innerHTML = items.join("");
   }
 })();
